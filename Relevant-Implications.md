@@ -1,1 +1,5 @@
-* 
+* Functionality
+I made sure to make my game as easy to function as possible. The functionality implication is that the game functions consistently without bugs. I had to fix a few bugs in my program to make this implication as evident as possible. I also provided instructions on the tp of the game to help the user use the game straight away rather than having to figure them out themselves
+
+* User-consideration
+user consideration is considering how the user will interact with the program. I tried to ensure that I made it easy for the user to understand and enjoy the game. I tried to make the game easy to use and to make the goal of the game understood which is to cross the road. I also gave the player space to mave around at the spawn point so they can have some room to figure out the controlls
